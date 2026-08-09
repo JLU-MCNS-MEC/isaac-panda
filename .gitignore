@@ -1,0 +1,14 @@
+logs/
+*.pt
+*.onnx
+*.mp4
+*.png
+__pycache__/
+*.pyc
+.conda/
+videos/
+exported/
+params/
+git/
+events.out.*
+*.log
