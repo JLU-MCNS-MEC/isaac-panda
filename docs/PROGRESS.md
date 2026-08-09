@@ -12,7 +12,7 @@
 
 ## 环境
 
-- **conda 环境**：`env_isaaclab`（与 unitee-sim 共用）
+- **conda 环境**：`env_isaaclab`（与 isaac-go2 共用）
 - **Isaac Lab 版本**：2.3.2
 - **Isaac Sim 版本**：5.1.0
 - **GPU**：RTX 5090 (32 GB)

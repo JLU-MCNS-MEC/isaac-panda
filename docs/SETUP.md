@@ -1,6 +1,6 @@
 # 环境搭建
 
-本工程与 `unitee-sim`（Go2 四足仿真）共享同一套 conda 环境。以下为快速引用，完整踩坑记录见 [unitee-sim/docs/SETUP.md](../unitee-sim/docs/SETUP.md)。
+本工程与 `isaac-go2`（Go2 四足仿真）共享同一套 conda 环境。以下为快速引用，完整踩坑记录见 [isaac-go2/docs/SETUP.md](../isaac-go2/docs/SETUP.md)。
 
 ## 前提
 
@@ -48,4 +48,4 @@ python source/isaaclab_tasks/isaaclab_tasks/manager_based/manipulation/reach/run
   --kit_args "$KIT"
 ```
 
-> **RTX 50 系必读**：`multiGpu/enabled=false` 和 `multiGpu/autoEnable=false` 不能省，详见 unitee-sim 的踩坑记录。
+> **RTX 50 系必读**：`multiGpu/enabled=false` 和 `multiGpu/autoEnable=false` 不能省，详见 isaac-go2 的踩坑记录。

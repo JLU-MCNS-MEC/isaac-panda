@@ -4,7 +4,7 @@
 
 ---
 
-## 已知注意事项（从 unitee-sim 继承）
+## 已知注意事项（从 isaac-go2 继承）
 
 1. **RTX 50 系必须禁用 multiGpu**：`--/renderer/multiGpu/enabled=false --/renderer/multiGpu/autoEnable=false`
 2. **SB3 不可用**：stable-baselines3 2.9.0 要求 torch≥2.8，与 Isaac Sim 的 torch 2.7.0+cu128 冲突

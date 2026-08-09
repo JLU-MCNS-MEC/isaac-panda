@@ -1,4 +1,4 @@
-# unitee-arm
+# isaac-panda
 
 Franka Emika Panda 机械臂操作仿真。在 Isaac Lab 中训练 RL 策略完成抓取、搬运、组装等操作任务。
 
@@ -6,9 +6,9 @@ Franka Emika Panda 机械臂操作仿真。在 Isaac Lab 中训练 RL 策略完�
 
 ---
 
-## 与 unitee-sim 的关系
+## 与 isaac-go2 的关系
 
-本工程与 [unitee-sim](https://github.com/qiaoxu123/unitee-sim)（Go2 四足）共享同一套 Isaac Lab 环境：
+本工程与 [isaac-go2](https://github.com/qiaoxu123/isaac-go2)（Go2 四足）共享同一套 Isaac Lab 环境：
 
 ```bash
 conda activate env_isaaclab        # 共用环境，不需要重新安装
@@ -48,7 +48,7 @@ conda activate env_isaaclab        # 共用环境，不需要重新安装
 
 ## 环境搭建
 
-环境已在 unitee-sim 搭建完成，本工程直接复用：
+环境已在 isaac-go2 搭建完成，本工程直接复用：
 
 ```bash
 conda activate env_isaaclab
@@ -69,7 +69,7 @@ python -c "from isaaclab_assets.robots.franka import FRANKA_PANDA_CFG; print('Fr
 ```
 ├── README.md
 ├── docs/
-│   ├── SETUP.md              环境搭建（引用 unitee-sim 共用环境）
+│   ├── SETUP.md              环境搭建（引用 isaac-go2 共用环境）
 │   ├── BENCHMARK.md           操作任务标准测试基准
 │   ├── PROGRESS.md            进度记录
 │   └── FINDINGS.md            踩坑记录
